@@ -1,0 +1,9 @@
+/built-employee-extension/
+deployment.js
+.env
+.env.*
+*.zip
+*.xlsx
+__pycache__/
+.venv/
+node_modules/
