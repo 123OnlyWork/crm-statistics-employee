@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Моя статистика ЦРМ</title>
+<link rel="stylesheet" href="personal.css">
+<script src="personal.js" defer></script>
+</head>
+<body>
+<h1>Моя статистика ЦРМ</h1>
+<p id="profile"></p>
+<label>Период <select id="period">
+<option value="1">Сегодня</option><option value="7">Последние 7 дней</option>
+<option value="30">Последние 30 дней</option>
+</select></label>
+<p id="status" role="status"></p>
+<div id="report" hidden>
+<table>
+<thead><tr><th>Раздел</th><th>В фокусе</th><th>Визиты</th><th>Загрузки</th><th>Ср. загрузка</th><th>Комментарии</th></tr></thead>
+<tbody id="totals"></tbody><tbody id="rows"></tbody>
+</table>
+</div>
+</body>
+</html>
