@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Статистика ЦРМ",
+  "version": "4.1.4",
+  "description": "Посещения, время в фокусе и сохранённые комментарии по страницам ЦРМ",
+  "permissions": [
+    "storage",
+    "webRequest",
+    "alarms",
+    "unlimitedStorage"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "Статистика ЦРМ",
+    "default_popup": "personal.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://rus-erp.ru/app",
+        "https://rus-erp.ru/app/*"
+      ],
+      "js": [
+        "routes.js",
+        "tracker.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "minimum_chrome_version": "130",
+  "host_permissions": [
+    "https://rus-erp.ru/*"
+  ]
+}
