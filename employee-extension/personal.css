@@ -1,0 +1,23 @@
+body{width:736px;margin:16px;color:#182537;background:#f5f7fa;font:14px system-ui,sans-serif}
+h1{margin:0;font-size:20px}p{margin:8px 0}select{font:inherit;padding:4px 7px}
+#report{max-height:380px;overflow:auto}table{width:100%;border-collapse:collapse;background:white}
+th,td{text-align:right;padding:8px 6px;border-bottom:1px solid #dde4ed}
+th:first-child,td:first-child{text-align:left;overflow-wrap:anywhere}
+th{background:#e7edf5;position:sticky;top:0}#totals{font-weight:bold;background:#f0f4fa}
+
+#report th,
+#report td {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+#report th:first-child,
+#report td:first-child {
+  width: 100%;
+}
+
+#report td:first-child {
+  max-width: 280px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
