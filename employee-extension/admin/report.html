@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Статистика команды ЦРМ</title>
+<link rel="stylesheet" href="report.css">
+<script src="jszip.min.js" defer></script>
+<script src="xlsx-export.js" defer></script>
+<script src="../deployment.js" defer></script>
+<script src="report.js" defer></script>
+<main>
+<h1>Администрирование</h1>
+<p>Чтобы открыть «Мою статистику», перейдите на вкладку CRM и нажмите значок расширения.</p>
+<form id="login">
+<label>Ключ администратора<input type="password" id="key" required autocomplete="off"></label>
+<button type="submit">Войти</button>
+</form>
+<section id="admin" hidden>
+<form id="filters">
+<label>С<input type="date" id="from" required></label>
+<label>По<input type="date" id="to" required></label>
+<button type="submit">Обновить отчёт</button>
+<button type="button" id="collect">Запросить сбор</button>
+</form>
+<button type="button" id="logout">Выйти</button>
+<p id="collection" role="status"></p>
+<section id="result" hidden>
+<label>Раздел<select id="section"><option value="">Все разделы</option></select></label>
+<button type="button" id="export">Скачать Excel (.xlsx)</button>
+<div class="table"><table>
+<thead><tr><th>Раздел</th><th>Аналитик</th><th>Визиты</th><th>Загрузки</th><th>В фокусе</th><th>Ожидание всего</th><th>Ожидание среднее</th><th>Комментарии</th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+</section>
+</section>
+<p id="status" role="status"></p>
+</main>
+</html>

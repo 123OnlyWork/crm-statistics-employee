@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Статистика ЦРМ",
-  "version": "4.1.4",
+  "version": "4.2.0",
   "description": "Посещения, время в фокусе и сохранённые комментарии по страницам ЦРМ",
   "permissions": [
     "storage",
